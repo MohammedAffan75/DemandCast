@@ -143,10 +143,3 @@ The output directory (default: `results/`) contains:
 
 Data and generated results are intentionally excluded from Git. Regenerate them
 locally by running the script.
-
-## GitHub contents
-
-Commit the source code, `README.md`, `requirements.txt`, and `.gitignore`.
-Do not commit downloaded Kaggle data, generated results, virtual environments,
-or Kaggle credentials. The ignore rules in this repository cover these files
-and directories.
