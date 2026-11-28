@@ -1,0 +1,21 @@
+# Dataset downloads and generated results
+data/
+results/
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
